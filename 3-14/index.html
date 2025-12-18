@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <title>Electron Advanced App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app">
+    <h1>Electron Desktop Application</h1>
+
+    <p class="description">
+      Це приклад розширеного Electron-додатку, який був
+      зібраний у форматі інсталятора для Windows x64.
+    </p>
+
+    <div class="card">
+      <p>✔ Інтерфейс створено на HTML + CSS</p>
+      <p>✔ Electron + electron-builder</p>
+      <p>✔ Фіксований розмір вікна</p>
+    </div>
+
+    <button id="actionBtn">Перевірити роботу</button>
+
+    <p id="result" class="result"></p>
+  </div>
+
+  <script>
+    document.getElementById('actionBtn').addEventListener('click', () => {
+      document.getElementById('result').innerText =
+        'Electron-додаток працює коректно ✔';
+    });
+  </script>
+</body>
+</html>

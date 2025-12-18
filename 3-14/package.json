@@ -1,0 +1,36 @@
+{
+  "name": "electron-advanced-build",
+  "version": "2.0.0",
+  "description": "Розширений навчальний Electron-додаток",
+  "author": "Student",
+  "main": "src/main.js",
+  "scripts": {
+    "start": "electron .",
+    "build": "electron-builder"
+  },
+  "devDependencies": {
+    "electron": "^30.0.0",
+    "electron-builder": "^24.13.3"
+  },
+  "build": {
+    "appId": "ua.edu.electron.advanced",
+    "productName": "Electron Advanced App",
+    "directories": {
+      "output": "electron-dist"
+    },
+    "files": [
+      "src/**/*",
+      "index.html",
+      "style.css",
+      "node_modules/**/*"
+    ],
+    "win": {
+      "target": [
+        {
+          "target": "nsis",
+          "arch": ["x64"]
+        }
+      ]
+    }
+  }
+}
